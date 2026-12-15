@@ -1,0 +1,60 @@
+extends layout
+
+block content
+    section.hero
+        span.tag SMART HEALTH SYSTEM
+        h1 Xin chào, Võ Thành Phúc!
+        p Chào mừng đến với hệ thống quản lý PHÚC CLINIC.
+        p Chăm sóc sức khỏe – Kết nối công nghệ.
+
+    h2.section-title Tổng quan phòng khám
+
+    #dashboard.stats
+        .stat
+            span 🏥
+            h2#specialties --
+            p Chuyên khoa
+
+        .stat
+            span 👨‍⚕️
+            h2#doctors --
+            p Bác sĩ
+
+        .stat
+            span 👥
+            h2#patients --
+            p Bệnh nhân
+
+        .stat
+            span 📅
+            h2#schedules --
+            p Lịch khám
+
+        .stat
+            span 📋
+            h2#appointments --
+            p Tổng phiếu hẹn
+
+        .stat
+            span ⏳
+            h2#pending --
+            p Chờ xác nhận
+
+        .stat
+            span ✔️
+            h2#confirmed --
+            p Đã xác nhận
+
+        .stat
+            span 💚
+            h2#completed --
+            p Hoàn thành
+
+    .panel
+        h2 Truy cập nhanh
+        .quick-links
+            a.btn(href="/manage/doctors") Quản lý bác sĩ
+            a.btn(href="/manage/schedules") Quản lý lịch khám
+            a.btn(href="/manage/appointments") Quản lý phiếu hẹn
+
+    p#message
