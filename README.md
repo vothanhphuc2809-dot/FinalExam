@@ -156,13 +156,7 @@ npm install
 
 Tạo file .env trong thư mục backend với các biến:
 
-```env
-PORT=3000
-MONGODB_URI=
-JWT_SECRET=
-ADMIN_EMAIL=
-ADMIN_PASSWORD=
-```
+<img width="734" height="157" alt="image" src="https://github.com/user-attachments/assets/570925b1-a93b-4863-a72a-13afc7826b15" />
 
 Điền thông tin kết nối MongoDB và thông tin xác thực hợp lệ của môi trường triển khai. Không công khai file .env.
 
@@ -197,6 +191,9 @@ Cài đặt Expo Go trên điện thoại và quét mã QR để chạy ứng d�
 Backend trực tuyến:
 
 https://finalexam-dclh.onrender.com
+
+-TÀI KHOẢN ADMIN: vothanhphuc2809@gmail.com
+-MẬT KHẨU ADMIN: THANHPHUC28092006
 
 ## 12. Build ứng dụng Android
 
