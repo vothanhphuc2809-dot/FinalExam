@@ -1,15 +1,15 @@
-# PHÚC CLINIC – SMART HEALTH
+# PHÚC CLINIC – HEALTH CLINIC
 
 ### HỆ THỐNG QUẢN LÝ PHÒNG KHÁM VÀ ĐẶT LỊCH KHÁM TRỰC TUYẾN
 
 ## 1. Thông tin sinh viên
 
 - Sinh viên: Võ Thành Phúc.
-- Lớp: CDCNTT18A22.
-- MSSV: Bổ sung mã sinh viên.
+- Lớp: CDCNTT18A.
+- MSSV: CDCNTT18A22.
 - Môn học: NodeJS & React Native.
 - Chủ đề 29: Clinic Booking – Phòng khám.
-- Dự án kết thúc môn năm 2026.
+- Dự án kết thúc môn năm .
 
 ## 2. Giới thiệu dự án
 
