@@ -318,35 +318,46 @@ https://finalexam-dclh.onrender.com/api
 
 ### Đăng nhập Admin
 
-![Đăng nhập](screenshots/website/01-dang-nhap-admin.png)
+<img width="1592" height="824" alt="image" src="https://github.com/user-attachments/assets/5140ccef-0cc0-4bf3-913f-2ed85c16342b" />
+
+-TÀI KHOẢN ADMIN: vothanhphuc2809@gmail.com
+
+-MẬT KHẨU ADMIN: THANHPHUC28092006
 
 ### Dashboard
 
-![Dashboard](screenshots/website/02-dashboard.png)
+<img width="1597" height="818" alt="image" src="https://github.com/user-attachments/assets/833929b6-7ead-4088-8193-6d042c11e43a" />
+
 
 ### Quản lý chuyên khoa
 
-![Chuyên khoa](screenshots/website/03-quan-ly-chuyen-khoa.png)
+<img width="1590" height="814" alt="image" src="https://github.com/user-attachments/assets/1f196387-98e4-4454-b2a9-3b85f604b7d8" />
+
 
 ### Quản lý bác sĩ
 
-![Bác sĩ](screenshots/website/04-quan-ly-bac-si.png)
+<img width="1585" height="775" alt="image" src="https://github.com/user-attachments/assets/e296eafb-bad3-4d1b-80e4-ff9e1c11ee5e" />
+
 
 ### Quản lý bệnh nhân
 
-![Bệnh nhân](screenshots/website/05-quan-ly-benh-nhan.png)
+<img width="1595" height="747" alt="image" src="https://github.com/user-attachments/assets/9579241b-62cb-4448-8ec8-0aefe16d2d17" />
+
 
 ### Quản lý lịch khám
 
-![Lịch khám](screenshots/website/06-quan-ly-lich-kham.png)
+<img width="1583" height="739" alt="image" src="https://github.com/user-attachments/assets/5b07b000-a3a4-4933-a866-7f7042ee85d3" />
+
 
 ### Quản lý phiếu hẹn
 
-![Phiếu hẹn](screenshots/website/07-quan-ly-phieu-hen.png)
+<img width="1593" height="735" alt="image" src="https://github.com/user-attachments/assets/66e73f4a-0876-4951-a05e-93684aab365f" />
 
-### Quản lý tài khoản
 
-![Tài khoản](screenshots/website/08-quan-ly-tai-khoan.png)
+### Hồ sơ cá nhân
+
+<img width="1587" height="757" alt="image" src="https://github.com/user-attachments/assets/44a7de5b-d987-46ad-9440-d6381dcbd218" />
+
 
 ## 15. Hình ảnh ứng dụng Android
 
@@ -423,11 +434,12 @@ https://finalexam-dclh.onrender.com
 
 ## 19. Hướng phát triển
 
-- Thông báo nhắc lịch khám.
-- Thanh toán trực tuyến.
-- Phân quyền riêng cho bác sĩ.
-- Phát triển phiên bản iOS.
-- Thống kê và báo cáo nâng cao.
+- Phát triển chức năng thông báo và nhắc nhở lịch khám cho bệnh nhân.
+- Tích hợp thanh toán viện phí trực tuyến.
+- Bổ sung chức năng phân quyền riêng cho bác sĩ.
+- Phát triển phiên bản ứng dụng dành cho hệ điều hành Android và iOS.
+- Xây dựng hệ thống thống kê, báo cáo nâng cao về bệnh nhân, bác sĩ và lịch khám.
+- Nâng cao tính bảo mật và tối ưu hiệu suất hệ thống.
 
 ## 20. Kết luận
 
