@@ -361,13 +361,19 @@ https://finalexam-dclh.onrender.com/api
 
 ## 15. Hình ảnh ứng dụng Android
 
-### Đăng nhập
+### Đăng nhập user
 
-![Đăng nhập](screenshots/mobile/01-dang-nhap.png)
+<img width="859" height="1908" alt="image" src="https://github.com/user-attachments/assets/2a2b544d-1d2d-4268-8ba2-588ebe26016b" />
+
+
+- TÀI KHOẢN: benhnhan01@example.com
+
+- MẬT KHẨU : PhucClinic@2026
 
 ### Đăng ký
 
-![Đăng ký](screenshots/mobile/02-dang-ky.png)
+<img width="859" height="1908" alt="image" src="https://github.com/user-attachments/assets/376927aa-5aec-41af-9fc0-b6ad48d519c9" />
+
 
 ### Trang chủ
 
