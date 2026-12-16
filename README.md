@@ -193,6 +193,7 @@ Backend trực tuyến:
 https://finalexam-dclh.onrender.com
 
 -TÀI KHOẢN ADMIN: vothanhphuc2809@gmail.com
+
 -MẬT KHẨU ADMIN: THANHPHUC28092006
 
 ## 12. Build ứng dụng Android
@@ -231,71 +232,87 @@ https://finalexam-dclh.onrender.com/api
 
 ### API 01 – Đăng nhập bệnh nhân
 
-![Đăng nhập](screenshots/postman/01-dang-nhap.png)
+<img width="947" height="700" alt="image" src="https://github.com/user-attachments/assets/c222a05a-5480-4b37-bd4a-bebbab48a102" />
+
 
 ### API 02 – Đăng ký bệnh nhân
 
-![Đăng ký](screenshots/postman/02-dang-ky.png)
+<img width="975" height="701" alt="image" src="https://github.com/user-attachments/assets/4025bacc-936e-46e7-a932-d6eb7fcfe2e2" />
+
 
 ### API 03 – Danh sách chuyên khoa
 
-![Danh sách chuyên khoa](screenshots/postman/03-danh-sach-chuyen-khoa.png)
+<img width="985" height="726" alt="image" src="https://github.com/user-attachments/assets/63f5e69b-0fb4-4073-a414-2e7aecd5e37a" />
+
 
 ### API 04 – Chi tiết chuyên khoa
 
-![Chi tiết chuyên khoa](screenshots/postman/04-chi-tiet-chuyen-khoa.png)
+<img width="965" height="729" alt="image" src="https://github.com/user-attachments/assets/4e438166-ea42-4959-bacd-4a8d95c2049a" />
+
 
 ### API 05 – Danh sách bác sĩ
 
-![Danh sách bác sĩ](screenshots/postman/05-danh-sach-bac-si.png)
+<img width="956" height="718" alt="image" src="https://github.com/user-attachments/assets/6295002c-9d0f-469b-930e-dcaa17c5587e" />
+
 
 ### API 06 – Chi tiết bác sĩ
 
-![Chi tiết bác sĩ](screenshots/postman/06-chi-tiet-bac-si.png)
+<img width="942" height="684" alt="image" src="https://github.com/user-attachments/assets/8dd294dd-4731-4b1a-93f3-1c54f7d5e099" />
+
 
 ### API 07 – Danh sách lịch khám
 
-![Danh sách lịch khám](screenshots/postman/07-danh-sach-lich-kham.png)
+<img width="969" height="723" alt="image" src="https://github.com/user-attachments/assets/c2686541-dd52-414d-8920-ec03dae2f846" />
+
 
 ### API 08 – Hồ sơ bệnh nhân
 
-![Hồ sơ bệnh nhân](screenshots/postman/08-ho-so-benh-nhan.png)
+<img width="934" height="702" alt="image" src="https://github.com/user-attachments/assets/5d11a067-fca2-4ec8-b6f9-8bbca438716f" />
+
 
 ### API 09 – Danh sách phiếu hẹn
 
-![Danh sách phiếu hẹn](screenshots/postman/09-danh-sach-phieu-hen.png)
+<img width="935" height="720" alt="image" src="https://github.com/user-attachments/assets/a2944ae8-7a39-46d2-adc5-16bec33dedad" />
+
 
 ### API 10 – Đặt lịch khám
 
-![Đặt lịch khám](screenshots/postman/10-dat-lich-kham.png)
+<img width="933" height="711" alt="image" src="https://github.com/user-attachments/assets/edcd69ec-08ee-4323-be1f-002ec5e7a6d8" />
+
 
 ### API 11 – Chi tiết phiếu hẹn
 
-![Chi tiết phiếu hẹn](screenshots/postman/11-chi-tiet-phieu-hen.png)
+<img width="936" height="734" alt="image" src="https://github.com/user-attachments/assets/897a2355-f138-466a-bd16-f69c5dc45f3a" />
+
 
 ### API 12 – Đổi lịch hẹn
 
-![Đổi lịch hẹn](screenshots/postman/12-doi-lich-hen.png)
+<img width="922" height="707" alt="image" src="https://github.com/user-attachments/assets/974e6651-3559-426d-86f4-b997742d2d80" />
+
 
 ### API 13 – Hủy lịch hẹn
 
-![Hủy lịch hẹn](screenshots/postman/13-huy-lich-hen.png)
+<img width="951" height="695" alt="image" src="https://github.com/user-attachments/assets/463ee38b-9193-458a-a210-2e248492082f" />
 
 ### API 14 – Xác nhận phiếu hẹn
 
-![Xác nhận phiếu hẹn](screenshots/postman/14-xac-nhan-phieu-hen.png)
+<img width="977" height="717" alt="image" src="https://github.com/user-attachments/assets/f95074e7-90d1-4658-8db2-acf4d124e339" />
+
 
 ### API 15 – Thêm chuyên khoa
 
-![Thêm chuyên khoa](screenshots/postman/15-them-chuyen-khoa.png)
+<img width="955" height="679" alt="image" src="https://github.com/user-attachments/assets/5f74ea06-9d66-4a65-867c-1dcc175a44a0" />
+
 
 ### API 16 – Thêm bác sĩ
 
-![Thêm bác sĩ](screenshots/postman/16-them-bac-si.png)
+<img width="962" height="725" alt="image" src="https://github.com/user-attachments/assets/01fb64ef-abc7-4368-83af-db2a895febfd" />
+
 
 ### API 17 – Đăng nhập Admin
 
-![Đăng nhập Admin](screenshots/postman/17-dang-nhap-admin.png)
+<img width="960" height="686" alt="image" src="https://github.com/user-attachments/assets/121fac95-ae10-477b-8f65-829f55e58f80" />
+
 
 ## 14. Hình ảnh Website quản trị
 
