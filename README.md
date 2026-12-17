@@ -232,57 +232,57 @@ https://finalexam-gkag.onrender.com/api
 
 ### API 01 – Đăng nhập bệnh nhân
 
-<img width="947" height="700" alt="image" src="https://github.com/user-attachments/assets/c222a05a-5480-4b37-bd4a-bebbab48a102" />
+<img width="1534" height="743" alt="image" src="https://github.com/user-attachments/assets/c600d42e-3a60-4ed8-bfad-6a7803e909f9" />
 
 
 ### API 02 – Đăng ký bệnh nhân
 
-<img width="975" height="701" alt="image" src="https://github.com/user-attachments/assets/4025bacc-936e-46e7-a932-d6eb7fcfe2e2" />
+<img width="1920" height="1034" alt="image" src="https://github.com/user-attachments/assets/3b030c8a-9385-47e1-b4f7-278d52157cb1" />
 
 
 ### API 03 – Danh sách chuyên khoa
 
-<img width="985" height="726" alt="image" src="https://github.com/user-attachments/assets/63f5e69b-0fb4-4073-a414-2e7aecd5e37a" />
+<img width="1920" height="1034" alt="image" src="https://github.com/user-attachments/assets/6828b6ab-91c4-40b8-b659-585b50a67249" />
 
 
 ### API 04 – Chi tiết chuyên khoa
 
-<img width="965" height="729" alt="image" src="https://github.com/user-attachments/assets/4e438166-ea42-4959-bacd-4a8d95c2049a" />
+<img width="1920" height="1034" alt="image" src="https://github.com/user-attachments/assets/4597e552-f2cd-4605-8351-834b908001a8" />
 
 
 ### API 05 – Danh sách bác sĩ
 
-<img width="956" height="718" alt="image" src="https://github.com/user-attachments/assets/6295002c-9d0f-469b-930e-dcaa17c5587e" />
+<img width="1920" height="1034" alt="image" src="https://github.com/user-attachments/assets/3631b8b9-0424-4483-8f15-04c7e94e9a69" />
 
 
 ### API 06 – Chi tiết bác sĩ
 
-<img width="942" height="684" alt="image" src="https://github.com/user-attachments/assets/8dd294dd-4731-4b1a-93f3-1c54f7d5e099" />
+<img width="1920" height="1034" alt="image" src="https://github.com/user-attachments/assets/cd3c56c3-d7dd-4920-804c-344c7e4a2698" />
 
 
 ### API 07 – Danh sách lịch khám
 
-<img width="969" height="723" alt="image" src="https://github.com/user-attachments/assets/c2686541-dd52-414d-8920-ec03dae2f846" />
+<img width="1920" height="1034" alt="image" src="https://github.com/user-attachments/assets/84af207e-2932-4072-a770-8c5ac59cf9cb" />
 
 
 ### API 08 – Hồ sơ bệnh nhân
 
-<img width="934" height="702" alt="image" src="https://github.com/user-attachments/assets/5d11a067-fca2-4ec8-b6f9-8bbca438716f" />
+<img width="1920" height="1034" alt="image" src="https://github.com/user-attachments/assets/b3a22373-1829-4b41-9e68-35c9f1c3b07a" />
 
 
 ### API 09 – Danh sách phiếu hẹn
 
-<img width="935" height="720" alt="image" src="https://github.com/user-attachments/assets/a2944ae8-7a39-46d2-adc5-16bec33dedad" />
+<img width="1920" height="1034" alt="image" src="https://github.com/user-attachments/assets/b7f7b543-3e39-4c11-a25e-237476aebea4" />
 
 
 ### API 10 – Đặt lịch khám
 
-<img width="933" height="711" alt="image" src="https://github.com/user-attachments/assets/edcd69ec-08ee-4323-be1f-002ec5e7a6d8" />
+<img width="1920" height="1034" alt="image" src="https://github.com/user-attachments/assets/da80091d-3e16-4be6-9ae3-a4a94245a42b" />
 
 
 ### API 11 – Chi tiết phiếu hẹn
 
-<img width="936" height="734" alt="image" src="https://github.com/user-attachments/assets/897a2355-f138-466a-bd16-f69c5dc45f3a" />
+<img width="1920" height="1034" alt="image" src="https://github.com/user-attachments/assets/8c390888-372b-45ff-af30-f90e3bd663c5" />
 
 
 ### API 12 – Đổi lịch hẹn
@@ -301,17 +301,17 @@ https://finalexam-gkag.onrender.com/api
 
 ### API 15 – Thêm chuyên khoa
 
-<img width="955" height="679" alt="image" src="https://github.com/user-attachments/assets/5f74ea06-9d66-4a65-867c-1dcc175a44a0" />
+<img width="1920" height="1034" alt="image" src="https://github.com/user-attachments/assets/33d1df4a-ac3f-4def-a641-ff0916d11a1e" />
 
 
 ### API 16 – Thêm bác sĩ
 
-<img width="962" height="725" alt="image" src="https://github.com/user-attachments/assets/01fb64ef-abc7-4368-83af-db2a895febfd" />
+<img width="1920" height="1034" alt="image" src="https://github.com/user-attachments/assets/5f38c9bf-9368-43a0-ad7e-4aa94cd8d293" />
 
 
 ### API 17 – Đăng nhập Admin
 
-<img width="960" height="686" alt="image" src="https://github.com/user-attachments/assets/121fac95-ae10-477b-8f65-829f55e58f80" />
+<img width="1920" height="1034" alt="image" src="https://github.com/user-attachments/assets/40538abd-3f00-408d-98d6-a99f74529f67" />
 
 
 ## 14. Hình ảnh Website quản trị
