@@ -9,7 +9,7 @@
 - MSSV: CDCNTT18A22.
 - Môn học: NodeJS & React Native.
 - Chủ đề 29: Clinic Booking – Phòng khám.
-- Dự án kết thúc môn năm .
+- Dự án kết thúc môn .
 
 ## 2. Giới thiệu dự án
 
