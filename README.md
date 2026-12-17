@@ -190,7 +190,7 @@ Cài đặt Expo Go trên điện thoại và quét mã QR để chạy ứng d�
 
 Backend trực tuyến:
 
-https://finalexam-dclh.onrender.com
+https://finalexam-gkag.onrender.com/login
 
 -TÀI KHOẢN ADMIN: vothanhphuc2809@gmail.com
 
@@ -228,7 +228,7 @@ Profile preview cần được cấu hình để tạo file APK có thể cài �
 
 Base URL:
 
-https://finalexam-dclh.onrender.com/api
+https://finalexam-gkag.onrender.com/api
 
 ### API 01 – Đăng nhập bệnh nhân
 
