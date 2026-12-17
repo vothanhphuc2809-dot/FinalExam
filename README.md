@@ -378,27 +378,31 @@ https://finalexam-gkag.onrender.com/api
 
 ### Trang chủ
 
-![Trang chủ](screenshots/mobile/03-trang-chu.png)
+<img width="922" height="2048" alt="image" src="https://github.com/user-attachments/assets/796c3a6e-f997-40c1-829b-33b26e7f25b9" />
 
 ### Danh sách bác sĩ
 
-![Danh sách bác sĩ](screenshots/mobile/04-danh-sach-bac-si.png)
+<img width="922" height="2048" alt="image" src="https://github.com/user-attachments/assets/e90d6c18-2522-45ba-b9ff-33fc93d4a19a" />
+
 
 ### Chi tiết bác sĩ
 
-![Chi tiết bác sĩ](screenshots/mobile/05-chi-tiet-bac-si.png)
+<img width="922" height="2048" alt="image" src="https://github.com/user-attachments/assets/1409a3d2-57e5-41d7-967f-24bade9deab4" />
+
 
 ### Đặt lịch khám
 
-![Đặt lịch khám](screenshots/mobile/06-dat-lich-kham.png)
+<img width="922" height="2048" alt="image" src="https://github.com/user-attachments/assets/1aa2cd77-6c4a-46b7-a790-e8059dcc9bf5" />
+
 
 ### Phiếu hẹn
 
-![Phiếu hẹn](screenshots/mobile/07-phieu-hen.png)
+<img width="922" height="2048" alt="image" src="https://github.com/user-attachments/assets/01412a5d-977c-43b4-ac69-a61d1dcf0271" />
+
 
 ### Hồ sơ cá nhân
 
-![Hồ sơ cá nhân](screenshots/mobile/08-ho-so-ca-nhan.png)
+<img width="922" height="2048" alt="image" src="https://github.com/user-attachments/assets/491795a5-7a3e-4213-8fcc-22bb6f012869" />
 
 ## 16. Triển khai trên Render
 
@@ -415,7 +419,7 @@ Các biến môi trường được cấu hình trực tiếp trên Render.
 
 Website trực tuyến:
 
-https://finalexam-dclh.onrender.com
+https://finalexam-gkag.onrender.com
 
 ## 17. Bảo mật
 
