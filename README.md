@@ -287,16 +287,17 @@ https://finalexam-gkag.onrender.com/api
 
 ### API 12 – Đổi lịch hẹn
 
-<img width="922" height="707" alt="image" src="https://github.com/user-attachments/assets/974e6651-3559-426d-86f4-b997742d2d80" />
+<img width="1920" height="1034" alt="image" src="https://github.com/user-attachments/assets/fcfe88e8-54ed-4297-b31e-1a8c71bf434a" />
 
 
 ### API 13 – Hủy lịch hẹn
 
-<img width="951" height="695" alt="image" src="https://github.com/user-attachments/assets/463ee38b-9193-458a-a210-2e248492082f" />
+<img width="1920" height="1034" alt="image" src="https://github.com/user-attachments/assets/5ac6302a-d205-48c5-ab46-7c69af63b8a9" />
+
 
 ### API 14 – Xác nhận phiếu hẹn
 
-<img width="977" height="717" alt="image" src="https://github.com/user-attachments/assets/f95074e7-90d1-4658-8db2-acf4d124e339" />
+<img width="1920" height="1034" alt="image" src="https://github.com/user-attachments/assets/ee6b4758-d66d-4e48-af81-ee21dbec9fff" />
 
 
 ### API 15 – Thêm chuyên khoa
