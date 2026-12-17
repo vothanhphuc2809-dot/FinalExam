@@ -297,7 +297,7 @@ https://finalexam-gkag.onrender.com/api
 
 ### API 14 – Xác nhận phiếu hẹn
 
-<img width="1920" height="1034" alt="image" src="https://github.com/user-attachments/assets/ee6b4758-d66d-4e48-af81-ee21dbec9fff" />
+<img width="1920" height="1034" alt="image" src="https://github.com/user-attachments/assets/40af2fc1-78c3-4725-8fca-c850b45b98fc" />
 
 
 ### API 15 – Thêm chuyên khoa
