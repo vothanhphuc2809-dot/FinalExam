@@ -1,7 +1,7 @@
 # DOC.md – PHÚC CLINIC – SMART HEALTH
 
 > **Dự án kết thúc môn NodeJS & React Native – Chủ đề 29: Clinic Booking – Phòng khám**  
-> Tài liệu phân tích, thiết kế và kiểm thử dự án. Nội dung được xây dựng theo đề tài PHÚC CLINIC của sinh viên và bố cục DOC.md trong tài liệu hướng dẫn tham khảo.
+> Tài liệu phân tích, thiết kế và kiểm thử dự án. Nội dung được xây dựng theo đề tài PHÚC CLINIC của sinh viên .
 
 ---
 
@@ -12,8 +12,8 @@
 | Tên dự án | **PHÚC CLINIC – SMART HEALTH** |
 | Chủ đề | 29 – Clinic Booking – Phòng khám |
 | Sinh viên | **Võ Thành Phúc** |
-| Lớp | Bổ sung sau |
-| MSSV | Bổ sung sau |
+| Lớp | CDCNTT18A |
+| MSSV | CDCNTT18A22 |
 | Backend | NodeJS, Express |
 | Website | Pug, HTML, CSS, JavaScript |
 | Mobile | React Native, Expo (Android) |
