@@ -89,7 +89,7 @@ Hệ thống tập trung vào nghiệp vụ quản lý phòng khám, đặt lị
 | 07 | Postman Collection | [Bộ 24 yêu cầu API](./PHUC-CLINIC.postman_collection.json) |
 | 08 | Postman Environment | [Biến môi trường Postman](./PHUC-CLINIC.postman_environment.json) |
 | 09 | Tài liệu kiểm thử | [KIEM-THU-29.md](./KIEM-THU-29.md) |
-| 10 | Video Demo | Đang cập nhật |
+| 10 | Video Demo | [🎬 Xem video demo PHÚC CLINIC](https://drive.google.com/file/d/1bupRXn9q4rbtmLOg7ZFCYG77CP1_lOcn/view?usp=sharing) |
 
 > Website sử dụng dịch vụ Render. Lần truy cập đầu tiên có thể cần chờ máy chủ khởi động.
 
@@ -1150,7 +1150,7 @@ Các biện pháp bảo mật được áp dụng trong Backend:
 | Sinh viên | Võ Thành Phúc |
 | MSSV | CDCNTT18A22 |
 | Chủ đề | 29 – Clinic Booking |
-| Đường dẫn video | Đang cập nhật |
+| Đường dẫn video | [🎬 XEM VIDEO DEMO SẢN PHẨM](https://drive.google.com/file/d/1bupRXn9q4rbtmLOg7ZFCYG77CP1_lOcn/view?usp=sharing) |
 
 ## 20.2. Nội dung trình bày dự kiến
 
