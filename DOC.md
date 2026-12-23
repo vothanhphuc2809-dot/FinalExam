@@ -61,7 +61,7 @@
 | 07 | Postman Environment | [Biến môi trường](./PHUC-CLINIC.postman_environment.json) |
 | 08 | Tài liệu kiểm thử | [KIEM-THU-29.md](./KIEM-THU-29.md) |
 | 09 | Hướng dẫn và 34 ảnh minh chứng | [README.md](./README.md) |
-| 10 | Video Demo | Đang cập nhật |
+| 10 | Video Demo | [🎬 Xem video demo PHÚC CLINIC](https://drive.google.com/file/d/1bupRXn9q4rbtmLOg7ZFCYG77CP1_lOcn/view?usp=sharing) |
 
 ---
 
@@ -2317,7 +2317,7 @@ Authorization: Bearer {{patient_token_B}}
 | Android APK | Expo Build | Đã có liên kết |
 | Kiểm thử T01 – T06 | Kịch bản nghiệm thu | Cần xác nhận kết quả thực tế |
 | Kiểm thử bản APK cuối | Thiết bị Android | Cần xác nhận |
-| Video demo | Liên kết video | Đang cập nhật |
+| | Video demo | [Xem video](https://drive.google.com/file/d/1bupRXn9q4rbtmLOg7ZFCYG77CP1_lOcn/view?usp=sharing) | Đã có liên kết |
 
 Các bảng kiểm thử trình bày điều kiện và kết quả mong đợi. Kết quả đạt được xác nhận thông qua thao tác thực tế, ảnh chụp hoặc nhật ký kiểm thử tương ứng.
 
@@ -2452,8 +2452,7 @@ Tên video dự kiến:
 VoThanhPhuc_CDCNTT18A22_ChuDe29.mp4
 ```
 
-**Liên kết video demo:** Đang cập nhật.
-
+**Liên kết video demo:** Đang cập nhật.**🎬 Liên kết video demo:** [Võ Thành Phúc – CDCNTT18A22 – Chủ đề 29](https://drive.google.com/file/d/1bupRXn9q4rbtmLOg7ZFCYG77CP1_lOcn/view?usp=sharing)
 ## 9.11. Nội dung chuẩn bị bảo vệ trực tiếp
 
 - Giới thiệu bài toán thực tế.
@@ -2517,7 +2516,7 @@ VoThanhPhuc_CDCNTT18A22_ChuDe29.mp4
 - [ ] Xác nhận kết quả 6 kịch bản tích hợp.
 - [ ] Kiểm tra tài khoản demo phục vụ bảo vệ.
 - [ ] Kiểm tra và thay đổi thông tin xác thực từng công khai.
-- [ ] Bổ sung video demo.
+- [x] Bổ sung video demo.
 - [ ] Kiểm tra toàn bộ liên kết trước khi nghiệm thu.
 
 ## 9.13. Hạn chế và hướng phát triển
