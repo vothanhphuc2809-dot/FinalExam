@@ -1,0 +1,280 @@
+{
+  "info": {
+    "name": "PHUC CLINIC - SMART HEALTH - 24 API",
+    "description": "Chủ đề 29 - Clinic Booking - Võ Thành Phúc - CDCNTT18A22",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "const id = parseInt(pm.info.requestName, 10);",
+          "const admin = [14,15,16,18,19,23,24];",
+          "if (![1,2,17].includes(id)) {",
+          "  const key = admin.includes(id) ? 'admin_token' : 'patient_token';",
+          "  const token = pm.environment.get(key);",
+          "  if (!token) throw new Error('Hãy đăng nhập trước để lấy token');",
+          "  pm.request.headers.upsert({key:'Authorization',value:'Bearer ' + token});",
+          "}",
+          "pm.request.headers.upsert({key:'Content-Type',value:'application/json'});"
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "const id = parseInt(pm.info.requestName, 10);",
+          "const created = [2,10,15,16,23,24];",
+          "const expected = id === 21 ? 403 : created.includes(id) ? 201 : 200;",
+          "pm.test('Kiểm tra HTTP ' + expected, function () {",
+          "  pm.response.to.have.status(expected);",
+          "});",
+          "if (pm.response.code === expected && id !== 21) {",
+          "  const data = pm.response.json();",
+          "  if (id === 1) pm.environment.set('patient_token', data.token);",
+          "  if (id === 17) pm.environment.set('admin_token', data.token);",
+          "  if (id === 10) pm.environment.set('appointment_id', data.appointment._id);",
+          "  if (id === 15) pm.environment.set('specialty_id', data.item._id);",
+          "  if (id === 16) pm.environment.set('doctor_id', data.item._id);",
+          "  if (id === 23) pm.environment.set('schedule_id', data.item._id);",
+          "  if (id === 24) pm.environment.set('new_schedule_id', data.item._id);",
+          "  if ([14,18,19].includes(id)) {",
+          "    const states = {14:'confirmed',18:'checked-in',19:'completed'};",
+          "    pm.test('Kiểm tra trạng thái phiếu hẹn', function () {",
+          "      pm.expect(data.item.status).to.equal(states[id]);",
+          "    });",
+          "  }",
+          "  if ([20,22].includes(id)) {",
+          "    const state = id === 20 ? 'completed' : 'cancelled';",
+          "    pm.test('Kiểm tra lịch sử cuộc hẹn', function () {",
+          "      pm.expect(data.some(x => x._id === pm.environment.get('appointment_id') && x.status === state)).to.equal(true);",
+          "    });",
+          "  }",
+          "}"
+        ]
+      }
+    }
+  ],
+  "item": [
+    {
+      "name": "01 - Đăng nhập bệnh nhân",
+      "request": {
+        "method": "POST",
+        "url": "{{base_url}}/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\":\"{{patient_email}}\",\"password\":\"{{patient_password}}\"}"
+        }
+      }
+    },
+    {
+      "name": "02 - Đăng ký bệnh nhân",
+      "request": {
+        "method": "POST",
+        "url": "{{base_url}}/auth/register",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"fullName\":\"Nguyễn Văn An\",\"email\":\"{{patient_email}}\",\"password\":\"{{patient_password}}\",\"phone\":\"0900000000\"}"
+        }
+      }
+    },
+    {
+      "name": "03 - Danh sách chuyên khoa",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/specialties"
+      }
+    },
+    {
+      "name": "04 - Chi tiết chuyên khoa",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/specialties/{{specialty_id}}"
+      }
+    },
+    {
+      "name": "05 - Danh sách bác sĩ",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/doctors"
+      }
+    },
+    {
+      "name": "06 - Chi tiết bác sĩ",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/doctors/{{doctor_id}}"
+      }
+    },
+    {
+      "name": "07 - Danh sách lịch khám",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/schedules?doctorId={{doctor_id}}"
+      }
+    },
+    {
+      "name": "08 - Hồ sơ bệnh nhân",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/profile"
+      }
+    },
+    {
+      "name": "09 - Danh sách phiếu hẹn",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/appointments"
+      }
+    },
+    {
+      "name": "10 - Đặt lịch khám",
+      "request": {
+        "method": "POST",
+        "url": "{{base_url}}/appointments",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"scheduleId\":\"{{schedule_id}}\",\"reason\":\"Khám sức khỏe định kỳ\"}"
+        }
+      }
+    },
+    {
+      "name": "11 - Chi tiết phiếu hẹn",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/appointments/{{appointment_id}}"
+      }
+    },
+    {
+      "name": "12 - Đổi lịch khám",
+      "request": {
+        "method": "PUT",
+        "url": "{{base_url}}/appointments/{{appointment_id}}",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"scheduleId\":\"{{new_schedule_id}}\",\"reason\":\"Thay đổi thời gian khám\"}"
+        }
+      }
+    },
+    {
+      "name": "13 - Hủy lịch khám",
+      "request": {
+        "method": "DELETE",
+        "url": "{{base_url}}/appointments/{{appointment_id}}"
+      }
+    },
+    {
+      "name": "14 - Xác nhận phiếu hẹn",
+      "request": {
+        "method": "PATCH",
+        "url": "{{base_url}}/appointments/{{appointment_id}}/status",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"status\":\"confirmed\"}"
+        }
+      }
+    },
+    {
+      "name": "15 - Thêm chuyên khoa",
+      "request": {
+        "method": "POST",
+        "url": "{{base_url}}/specialties",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"Khoa Nội Tổng Quát {{$timestamp}}\",\"description\":\"Khám sức khỏe tổng quát\"}"
+        }
+      }
+    },
+    {
+      "name": "16 - Thêm bác sĩ",
+      "request": {
+        "method": "POST",
+        "url": "{{base_url}}/doctors",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"fullName\":\"BS. Nguyễn Minh Tuấn\",\"specialtyId\":\"{{specialty_id}}\",\"experience\":10,\"description\":\"Bác sĩ chuyên khoa nội tổng quát\",\"fee\":200000,\"active\":true}"
+        }
+      }
+    },
+    {
+      "name": "17 - Đăng nhập quản trị viên",
+      "request": {
+        "method": "POST",
+        "url": "{{base_url}}/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\":\"{{admin_email}}\",\"password\":\"{{admin_password}}\"}"
+        }
+      }
+    },
+    {
+      "name": "18 - Tiếp nhận bệnh nhân",
+      "request": {
+        "method": "PATCH",
+        "url": "{{base_url}}/appointments/{{appointment_id}}/status",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"status\":\"checked-in\"}"
+        }
+      }
+    },
+    {
+      "name": "19 - Hoàn thành khám bệnh",
+      "request": {
+        "method": "PATCH",
+        "url": "{{base_url}}/appointments/{{appointment_id}}/status",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"status\":\"completed\"}"
+        }
+      }
+    },
+    {
+      "name": "20 - Lịch sử khám hoàn thành",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/appointments?status=completed"
+      }
+    },
+    {
+      "name": "21 - Kiểm tra phân quyền bệnh nhân",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/dashboard"
+      }
+    },
+    {
+      "name": "22 - Lịch sử phiếu đã hủy",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/appointments?status=cancelled"
+      }
+    },
+    {
+      "name": "23 - Tạo lịch khám buổi sáng",
+      "request": {
+        "method": "POST",
+        "url": "{{base_url}}/schedules",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"doctorId\":\"{{doctor_id}}\",\"date\":\"{{exam_date}}\",\"startTime\":\"08:00\",\"endTime\":\"09:00\",\"capacity\":10,\"active\":true}"
+        }
+      }
+    },
+    {
+      "name": "24 - Tạo lịch khám thay thế",
+      "request": {
+        "method": "POST",
+        "url": "{{base_url}}/schedules",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"doctorId\":\"{{doctor_id}}\",\"date\":\"{{exam_date}}\",\"startTime\":\"10:00\",\"endTime\":\"11:00\",\"capacity\":10,\"active\":true}"
+        }
+      }
+    }
+  ]
+}
