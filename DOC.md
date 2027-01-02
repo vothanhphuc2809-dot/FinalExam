@@ -61,7 +61,7 @@
 | 07 | Postman Environment | [Biến môi trường](./PHUC-CLINIC.postman_environment.json) |
 | 08 | Tài liệu kiểm thử | [KIEM-THU-29.md](./KIEM-THU-29.md) |
 | 09 | Hướng dẫn và 34 ảnh minh chứng | [README.md](./README.md) |
-| 10 | Video Demo | [🎬 Xem video demo PHÚC CLINIC](https://drive.google.com/file/d/1bupRXn9q4rbtmLOg7ZFCYG77CP1_lOcn/view?usp=sharing) |
+| 10 | Video Demo | [🎬 Xem video demo PHÚC CLINIC](https://drive.google.com/file/d/1OsjUw1TQBokOdAVOOVMuwSNt2cl0UWY3/view?usp=sharing) |
 
 ---
 
@@ -2761,7 +2761,7 @@ Tên video dự kiến:
 VoThanhPhuc_CDCNTT18A22_ChuDe29.mp4
 ```
 
-**Video demo:** [🎬 Võ Thành Phúc – CDCNTT18A22 – Chủ đề 29](https://drive.google.com/file/d/1bupRXn9q4rbtmLOg7ZFCYG77CP1_lOcn/view?usp=sharing)
+**Video demo:** [🎬 Võ Thành Phúc – CDCNTT18A22 – Chủ đề 29](https://drive.google.com/file/d/1OsjUw1TQBokOdAVOOVMuwSNt2cl0UWY3/view?usp=sharing)
 ## 9.11. Nội dung chuẩn bị bảo vệ trực tiếp
 
 - Giới thiệu bài toán thực tế.
