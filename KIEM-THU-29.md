@@ -35,10 +35,12 @@
 | GitHub | [Mã nguồn](https://github.com/vothanhphuc2809-dot/FinalExam) |
 | Website | [PHÚC CLINIC](https://finalexam-gkag.onrender.com/login) |
 | Expo | [Expo Project](https://expo.dev/accounts/thanhphuc79/projects/mobile) |
+| Android APK | [Tải ứng dụng Android](https://expo.dev/accounts/thanhphuc79/projects/mobile/builds/7fe40763-15c7-427f-8ccf-0f65522b8dba) |
 | Postman Collection | [Collection](./PHUC-CLINIC.postman_collection.json) |
 | Postman Environment | [Environment](./PHUC-CLINIC.postman_environment.json) |
 | Tài liệu dự án | [DOC.md](./DOC.md) |
 | Hướng dẫn sử dụng | [README.md](./README.md) |
+| Video Demo | [🎬 XEM VIDEO DEMO PHÚC CLINIC](https://drive.google.com/file/d/1OsjUw1TQBokOdAVOOVMuwSNt2cl0UWY3/view?usp=sharing) |
 
 ## 4. Môi trường kiểm thử
 
@@ -275,10 +277,38 @@ flowchart TD
 
 ## 12. Minh chứng kiểm thử
 
-Các hình ảnh kiểm thử API ban đầu được trình bày
-trong tài liệu README của dự án.
+### 12.1. Hình ảnh minh chứng
 
-[Xem hình ảnh kiểm thử tại README.md](./README.md)
+| Nội dung | Số lượng |
+|---|---:|
+| Cấu hình môi trường | 1 |
+| Kiểm thử Postman | 17 |
+| Website quản trị | 8 |
+| Ứng dụng Android | 8 |
+| Tổng cộng | **34** |
+
+[📷 Xem toàn bộ 34 ảnh minh chứng tại README.md](./README.md)
+
+### 12.2. Tài liệu kiểm thử API
+
+- [Postman Collection – 24 yêu cầu](./PHUC-CLINIC.postman_collection.json)
+- [Postman Environment](./PHUC-CLINIC.postman_environment.json)
+- [Tài liệu phân tích và thiết kế hệ thống](./DOC.md)
+
+Các mã HTTP và kịch bản trong tài liệu là kết quả
+mong đợi để đối chiếu khi thực hiện kiểm thử.
+
+### 12.3. Video demo sản phẩm
+
+| Thông tin | Nội dung |
+|---|---|
+| Sinh viên | Võ Thành Phúc |
+| MSSV | CDCNTT18A22 |
+| Lớp | CDCNTT18A |
+| Chủ đề | 29 – Clinic Booking |
+| Tên dự án | PHÚC CLINIC – SMART HEALTH |
+| Nền tảng | Website và Android |
+| Video | [🎬 XEM VIDEO DEMO](https://drive.google.com/file/d/1OsjUw1TQBokOdAVOOVMuwSNt2cl0UWY3/view?usp=sharing) |
 
 Bộ Collection mở rộng gồm 24 yêu cầu.
 Các mã HTTP và kịch bản trong tài liệu này
